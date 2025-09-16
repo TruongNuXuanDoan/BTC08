@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+D:\LTWEB\BTChuong8\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3444669707.index
+1087088473.index
+1231686907.index
+1153373232.index
+1700411595.index
+3418901092.index
